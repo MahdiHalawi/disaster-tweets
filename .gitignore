@@ -1,0 +1,13 @@
+# Model weights (too large)
+*.pt
+*.bin
+
+# Dataset
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Colab
+.ipynb_checkpoints/
